@@ -1,2 +1,1 @@
-# kazenonepartners
-風の音パートナーズ
+# Kazenone Partners Website
